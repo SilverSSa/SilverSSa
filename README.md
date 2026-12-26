@@ -13,7 +13,7 @@ I'm **Mohammed Hasan Alsfeany (`SilverSSa`)** — a Computer Science graduate bu
 
 ## Flagship Private Case Studies
 
-### ProspectGraph — Commercial-Intelligence & Customer-Discovery Engine *(Private)*
+### [ProspectGraph — Commercial-Intelligence & Customer-Discovery Engine](prospectgraph.md) *(Private Source — Public Case Study)*
 
 Always-on **TypeScript / Zod / PostgreSQL / MCP** lead-discovery engine that replaces fragile link scraping with a strict **verified commercial graph**:
 
@@ -24,22 +24,22 @@ Always-on **TypeScript / Zod / PostgreSQL / MCP** lead-discovery engine that rep
 - **Measured dual-agent lift:** Verified people `19% → 54%`, decision makers `19% → 38%`, commercial persons `7% → 42%`, READY accounts `17% → 24%` (`10/10` audit-PASS), backup coverage `29% → 75%`, and **`1,610+` unit + `64` integration + `94` offline eval tests** passing.
 - Exposes **9 `prospect.*` MCP tools** for agentic research workflows with deterministic offline fixtures.
 
-![ProspectGraph Measured Benchmarks & Trust Scorecard](assets/prospectgraph-metrics.png)
+[![ProspectGraph Measured Benchmarks & Trust Scorecard](linkedin/01_validation_metrics.png)](prospectgraph.md)
 
 ---
 
-### Brain Bridge — Frameless Multi-Agent Desktop Orchestrator *(Private)*
+### [Brain Bridge — Frameless Multi-Agent Desktop Orchestrator](brain-bridge.md) *(Private Source — Public Showcase)*
 
 Pure-black & brass **Python / Tkinter / OpenAI-compatible proxy (`:8090`)** unifying **AnythingLLM**, **Local Qwen**, **ChatGPT Web**, **Gemini Harness**, **Google AI Studio (Nano Banana 3 + Gemini Neon Slicer)**, and **Unity QA v1/v2**:
 
 - Animated **6-stage live workflow graph** with contextual per-node controls, **External Processing** fallback to Local Qwen, **4-agent adversarial `/swarm` council**, docked **Unity Live View**, and **29/29 offline regression tests**.
 - Built-in synced **`Chat`** window with dynamic wrapping, inline `S / M / Full` image sizing, and backup-first safe patching.
 
-![Brain Bridge Live Workflow States](assets/brain-bridge-overview.png)
+[![Brain Bridge Live Workflow States](assets/brain-bridge-overview.png)](brain-bridge.md)
 
 ---
 
-### Rewined Train — Cooperative Voxel Survival on Rails *(Private)*
+### [Rewined Train — Cooperative Voxel Survival on Rails](rewined-train.md) *(Private Source — Public Showcase)*
 
 **Unity 6 (URP / C#)** co-op survival game featuring a custom **VoxelForge** greedy-meshing engine, **15 canonical biomes**, **396 generated prefabs (`11.65M` fine voxels)**, **4 rigged biome bosses** with weakpoint mechanics, **Weapon Engine 2.0**, a custom **Audio Studio (`213 SFX / 631 clips`)**, NGO multiplayer foundation, and **`304+` EditMode tests**.
 
